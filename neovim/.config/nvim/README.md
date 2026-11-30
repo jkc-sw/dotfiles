@@ -28,7 +28,7 @@ Languages use LazyVim's extras, imported in `lua/config/lazy.lua` (not
 `lang.{clangd,cmake,docker,go,java,json,markdown,nix,python,rust,tex,typescript,yaml}`,
 `formatting.prettier` and `coding.mini-surround`. Java uses the Nix `jdtls`
 launcher. `lua/plugins/lsp.lua` only adds servers no extra covers (Bash, MATLAB,
-Groovy, PowerShell, pylsp) and small overrides; `lua/plugins/formatting.lua`
+Groovy, PowerShell) and small overrides; `lua/plugins/formatting.lua`
 keeps Alejandra for Nix and Ruff for Python. Add a language by importing its
 extra and supplying its tools through Home Manager.
 

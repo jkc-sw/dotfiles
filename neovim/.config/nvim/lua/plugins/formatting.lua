@@ -6,7 +6,6 @@ return {
       formatters_by_ft = {
         nix = { 'alejandra' },
         bash = { 'shfmt' },
-        -- Avoid LSP fallback formatting, which pylsp would also offer.
         python = { 'ruff_format' },
       },
     },

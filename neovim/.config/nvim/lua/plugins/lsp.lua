@@ -43,13 +43,6 @@ return {
             on_dir(vim.fn.getcwd())
           end,
         },
-        pylsp = {
-          single_file_support = false,
-          root_dir = function(_, on_dir)
-            on_dir(vim.fn.getcwd())
-          end,
-          settings = { pylsp = { plugins = { pycodestyle = { maxLineLength = 300 } } } },
-        },
         powershell_es = {
           cmd = vim.fn.executable 'power_es_work.sh' == 1 and { 'power_es_work.sh' }
             or { 'powershell-editor-services', '-Stdio' },
