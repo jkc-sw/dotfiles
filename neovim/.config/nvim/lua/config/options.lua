@@ -1,6 +1,9 @@
 vim.g.lazyvim_picker = 'snacks'
 vim.g.have_nerd_font = true
 
+-- The python extra enables this server and disables pyright/basedpyright.
+vim.g.lazyvim_python_lsp = 'ty'
+
 -- Format only on request (<leader>cf); <leader>uf re-enables format on save.
 vim.g.autoformat = false
 
