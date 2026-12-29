@@ -185,7 +185,6 @@ rt() (
 
 alias ag=lazygit
 alias ai=yazi
-alias o=jj
 alias ta=tmux_attach
 alias to=tmux_attach
 alias un='nou run'
@@ -321,10 +320,12 @@ restore_starship() {
 add_shell_specific() {
     forshell="$(ps --no-headers -o comm -p $$)"
     # forshell="$1"
-    if [[ ! -d '/tmp/bypass-starship' ]]; then
-        eval "$(starship init "$forshell")"
-    else
-        echowarning "starship is bypassed in startup. Restore with \`restore_starship\`"
+    if command -v starship &>/dev/null; then
+        if [[ ! -d '/tmp/bypass-starship' ]]; then
+            eval "$(starship init "$forshell")"
+        else
+            echowarning "starship is bypassed in startup. Restore with \`restore_starship\`"
+        fi
     fi
     eval "$(zoxide init --cmd 'c' "$forshell")"
 

@@ -7,7 +7,6 @@ PowerShellEditorServices.json
 result
 .zcompdump
 /neovim/.config/github-copilot
-.jj/
 .env
 .env.*
 !.env.example
