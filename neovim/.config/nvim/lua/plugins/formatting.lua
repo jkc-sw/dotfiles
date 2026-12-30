@@ -4,6 +4,8 @@ return {
     -- Language extras and formatting.prettier supply the remaining formatters.
     opts = {
       formatters_by_ft = {
+        -- Drop the Go extra's goimports/gofumpt; formatting falls back to gopls.
+        go = {},
         nix = { 'alejandra' },
         bash = { 'shfmt' },
         python = { 'ruff_format' },

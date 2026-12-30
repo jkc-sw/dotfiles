@@ -86,8 +86,10 @@ buffer-local, defined in the `jerry` ftplugins, and expand after a delimiter
 such as Space. Trailing whitespace is trimmed on save, except in diffs and
 Markdown, where two trailing spaces are a line break.
 
-Conform uses Nix-provided StyLua, Alejandra, shfmt, Ruff, Prettier, goimports
-and gofumpt.
+Conform uses Nix-provided StyLua, Alejandra, shfmt, Ruff and Prettier.
+Go has no external formatter; manual formatting falls back to gopls.
+gopls needs a `go` toolchain on `PATH`, supplied by the project or host; without
+one, opening a Go file reports an error and gopls does not attach.
 `:ConformInfo` shows the selected formatter. Format on save is off
 (`vim.g.autoformat = false`); format with `<leader>cf`, or re-enable it with
 LazyVim's `<leader>uf` / `<leader>uF` toggles. `:LuaFormat` and `:LuaLint`
